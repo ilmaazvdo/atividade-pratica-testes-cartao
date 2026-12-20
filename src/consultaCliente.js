@@ -1,8 +1,8 @@
-// Declara a função responsável por consultar a situação financeira do cliente.
+// Declara a função responsável por analisar a situação financeira do cliente.
 // Recebe o CPF como parâmetro.
 function consultarInadimplencia(cpf) {
-  // Retorna true se o cliente possuir inadimplência
-  // e false caso contrário.
+  // Retorna true se o cliente possuir inadimplência.
+  // Retorna false caso contrário.
   return Math.random() < 0.3;
 }
 
